@@ -5,19 +5,6 @@
 
 Nature. Tech. Minimalism.
 
-<table align="center" border="0">
-  <tr>
-    <td align="center" valign="top">
-      <h3>📂 Projects</h3>
-      <a href="https://github.com/LopesHPedro/sales-analysis">Olist Data Analysis</a><br><br>
-    </td>
-  </tr>
-</table>
-
-### 📱 Social
-<a href="https://www.linkedin.com/in/lopeshpedro/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" width="160"></a>
-
-
 *"Live as if life were a moment, learn as if life were an eternity."*
 
 </div>
