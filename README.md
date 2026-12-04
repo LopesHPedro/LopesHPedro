@@ -1,7 +1,7 @@
 <div align="center">
 
 # Pedro Henrique Lopes
-*Information Systems Student @ UNIFEI*
+*Information Systems student · Undergraduate researcher at UNIFEI (CNPq fellow)*
 
 Software Engineering & Development
 
